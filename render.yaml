@@ -1,0 +1,10 @@
+
+services:
+  - type: web
+    name: earntowatch
+    env: python
+    buildCommand: ""
+    startCommand: "python app.py"
+    envVars:
+      - key: DATABASE_URL
+        value: postgres://earntowatch_db_user:OzAmzJTZyiwxlZHN6MKiJvUap87vSqtk@dpg-d3qcejk9c44c73cl9nu0-a/earntowatch_db
